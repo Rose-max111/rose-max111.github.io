@@ -28,5 +28,6 @@ GitHub's guide: https://docs.github.com/en/pages/getting-started-with-github-pag
 - `styles.css`: typography, grayscale palette, responsive layout, and print styles.
 - `assets/Yiming-Lu-CV.pdf`: downloadable CV; replace this file to update it.
 - `assets/favicon.svg`: grayscale initials icon.
+- `assets/portrait.jpg`: profile photo; the displayed crop is controlled by `.portrait img` in `styles.css`.
 
 No analytics, external fonts, or JavaScript are required.

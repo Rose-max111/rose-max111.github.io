@@ -21,9 +21,8 @@ strong { font-weight: 600; }
 .skip-link:focus { transform: translateY(0); color: #fff; }
 .page { max-width: 1180px; padding: 5.5rem 3.5rem 2rem; margin: 0 auto; display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 5.5rem; }
 .profile { align-self: start; position: sticky; top: 4rem; }
-.monogram { display: inline-block; font: 3.8rem/1 var(--serif); letter-spacing: -.09em; text-decoration: none; margin: 0 0 2.2rem -.15rem; }
-.monogram span { color: #929292; }
-.monogram:hover { text-decoration: none; }
+.portrait { display: block; position: relative; width: 11rem; max-width: 100%; aspect-ratio: 1; overflow: hidden; border-radius: 50%; border: 1px solid var(--line); background: var(--soft); margin-bottom: 1.8rem; }
+.portrait img { display: block; position: absolute; width: 250%; max-width: none; height: auto; left: -46%; top: -60%; }
 .name { display: block; font-size: 1.4rem; font-weight: 650; letter-spacing: -.035em; text-decoration: none; }
 .role { margin-top: .55rem; line-height: 1.55; }
 .affiliation { margin-top: .9rem; font-size: .875rem; color: var(--muted); line-height: 1.65; }
@@ -85,7 +84,7 @@ footer a { text-decoration: none; }
   html { scroll-padding-top: 1.5rem; }
   .page { display: block; padding: 2rem 1.5rem 1.5rem; }
   .profile { position: static; margin-bottom: 3rem; display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 1.5rem; align-items: start; }
-  .monogram { font-size: 3.5rem; margin: .25rem 0 0; }
+  .portrait { width: 7rem; margin: .25rem 0 0; }
   .name { font-size: 1.3rem; }
   .role { margin-top: .25rem; font-size: .875rem; }
   .role br, .affiliation br { display: none; }
@@ -109,7 +108,7 @@ footer a { text-decoration: none; }
   body { background: #fff; font-size: 10pt; }
   .page { display: block; padding: 0; }
   .profile { position: static; margin-bottom: 1.5rem; }
-  .monogram, nav, .profile-links, .skip-link, footer { display: none; }
+  .portrait, nav, .profile-links, .skip-link, footer { display: none; }
   .role, .affiliation { display: none; }
   h1 { font-size: 24pt; }
   .intro { padding-bottom: 1.5rem; }
