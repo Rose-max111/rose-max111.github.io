@@ -24,7 +24,7 @@ GitHub's guide: https://docs.github.com/en/pages/getting-started-with-github-pag
 
 ## Editing
 
-- `index.html`: biography, research, publication entries, education, experience, and links.
+- `index.html`: About, publication entries, and contact/CV links.
 - `styles.css`: typography, grayscale palette, responsive layout, and print styles.
 - `assets/Yiming-Lu-CV.pdf`: downloadable CV; replace this file to update it.
 - `assets/favicon.svg`: grayscale initials icon.
